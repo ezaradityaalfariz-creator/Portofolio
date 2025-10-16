@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ezar | Portfolio</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0f1f0f;
+  color: #d4f0c0;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  background-color: #163816;
+  padding: 10px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  z-index: 100;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #d4f0c0;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #7fc05a;
+}
+
+section {
+  padding: 100px 10%;
+}
+
+
+#home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(rgba(15,31,15,0.8), rgba(15,31,15,0.8)), url('https://via.placeholder.com/1920x1080') no-repeat center/cover;
+}
+
+#home .home-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1200px;
+}
+
+#home .home-text {
+  text-align: center;
+  max-width: 600px;
+}
+
+#home h1 {
+  font-size: 3.5em;
+  color: #7fc05a;
+  margin-bottom: 15px;
+}
+
+#home p {
+  font-size: 1.4em;
+  background: rgba(0,0,0,0.3);
+  padding: 10px 5px;
+  border-radius: 8px;
+}
+
+
+#home .home-image img {
+  max-width: 40%;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  
+}
+
+
+#about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #7fc05a;
+}
+
+.about-card {
+  background-color: #1f4d1f;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 800px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+#about h2 {
+  color: #7fc05a;
+  font-size: 2.5em;
+  margin-bottom: 15px;
+}
+
+#about p {
+  font-size: 1.1em;
+  line-height: 1.7;
+}
+
+
+#gallery {
+  background-color: #1b3a1b;
+  text-align: center;
+}
+
+#gallery h2 {
+  color: #7fc05a;
+  font-size: 2.5em;
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.gallery-item {
+  background-color: #1f4d1f;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 300px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.gallery-item p {
+  padding: 10px;
+  font-size: 0.95em;
+}
+
+
+#contact {
+  background-color: #163816;
+}
+
+#contact h2 {
+  color: #7fc05a;
+  font-size: 2.5em;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #2a5f2a;
+  background-color: #0f1f0f;
+  color: #d4f0c0;
+  font-size: 1em;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #a0c090;
+}
+
+.contact-form button {
+  padding: 12px;
+  border: none;
+  background-color: #7fc05a;
+  color: #0f1f0f;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #5fa03f;
+}
+
+.contact-info {
+  text-align: center;
+  margin-top: 20px;
+  color: #cce8b0;
+  line-height: 1.4;
+}
+
+.contact-map iframe {
+  width: 55%;
+  height: 350px;
+  border: none;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto 50px auto;
+}
+
+
+footer {
+  background-color: #1f4d1f;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #cce8b0;
+  border-top: 1px solid #2a5f2a;
+}
+</style>
+</head>
+<body>
+
+
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+
+<section id="home">
+  <div class="home-content">
+   
+    <div class="home-text">
+      <h1>Hello, I’m Ezar Aditya Alfariz Nasution</h1>
+      <p>I am a Web Developer</p>
+    </div>
+
+    
+    <div class="home-image">
+  
+    </div>
+  </div>
+</section>
+
+
+<section id="about">
+  <div class="about-card">
+    <h2>About Me</h2>
+    <p>
+      Hello! My name is <b>Ezar Aditya Alfariz Nasution</b>. I am a university student majoring in Information Systems. 
+      I am passionate about web development, database management, and creating effective IT solutions. 
+      I enjoy combining creativity with technology to build impactful projects that improve efficiency and user experience.
+    </p>
+  </div>
+</section>
+
+
+<section id="gallery">
+  <h2>My Gallery</h2>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src= "gambar/1.jpg" alt="Project 1">
+     <p>Website project built with modern responsive design principles.</p>
+    </div>
+    <div class="gallery-item">
+      <img src= "gambar/2.jpg" alt="Project 2">
+      <p>Data visualization dashboard developed for system performance analysis.</p>
+    </div>
+    <div class="gallery-item">
+      <img src="gambar/3.jpg" alt="Project 3">
+      <p>UI/UX design exploration with a focus on clean user experience.</p>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact-form">
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="contact-info">
+     <strong> Hubungi kontak : </strong> <br><em>
+      Email: ezar.aditya@email.com <br></em>
+      <em>Telp: +62 812 3456 7890</em>
+    </div>
+  </div>
+
+  <div class="contact-map">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.308848770028!2d110.3695!3d-7.8463!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a57b8b4c5cbbf%3A0x2c73f50e2a29c1e!2sUniversitas%20Teknologi%20Yogyakarta!5e0!3m2!1sid!2sid!4v1234567890"
+      allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 Ezar Aditya. All rights reserved.
+</footer>
+
+</body>
+</html>
